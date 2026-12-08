@@ -1,112 +1,77 @@
-<!doctype html><html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="icon" href="favicon.svg">
-<title>GameForge+ — Blog</title>
-<link rel="stylesheet" href="assets/css/style.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>The USA Sports Hub Blog: NFL & MLB Insights</title>
+<meta name="description" content="The ultimate resource for sports fans. Find expert analysis, game previews, and tips for following the NFL and MLB seasons.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-</head><body>
-<nav class="nav"><div class="container nav-inner">
-  <a class="logo" href="index.html"><img src="assets/img/logo.svg" alt="GameForge+ icon"><span>GameForge+</span></a>
-  <div class="menu" data-nav-menu>
-    <a href="index.html">Home</a><a href="game.html">Play Game</a><a href="leaderboard.html">Leaderboard</a>
-    <a href="about.html">About</a><a href="blog.html" style="opacity:1;font-weight:800">Blog</a><a href="faq.html">FAQ</a>
-    <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="index.html#contact">Contact</a>
+<link rel="stylesheet" href="assets/css/style.css" />
+<style>:root{--primary:#003594;--secondary:#d50a0a;--bg:#f4f4f4;--text:#333;--surface:#fff}body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif}.nav{background:var(--surface);border-bottom:3px solid var(--secondary)}.hero{background:linear-gradient(135deg,#003594,#b30000);color:#fff}.hero h1,.hero p{color:#fff}.btn{background:var(--secondary);color:#fff;border:none}.btn.ghost{background:transparent;border:2px solid #fff;color:#fff}.nav .btn.ghost{color:var(--primary);border:2px solid var(--primary)}.card{background:var(--surface);border-radius:8px;box-shadow:0 4px 6px rgba(0,0,0,0.1)}.pill{background:rgba(255,255,255,0.2);color:#fff}footer{background:#111;color:#aaa}</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="Home"><img src="assets/img/logo.svg" alt="USA Sports Hub Logo"><span>USA Sports Hub</span></a>
+    <div class="menu" data-nav-menu>
+      <a href="index.html" >Home</a>
+      <a href="game.html" >Sports Guides</a>
+      <a href="about.html" >About</a>
+      <a href="blog.html" style='opacity:1;font-weight:800'>Blog</a>
+      <a href="faq.html" >FAQ</a>
+      <a href="privacy.html" >Privacy</a>
+      <a href="terms.html" >Terms</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="right"><a class="btn ghost" data-nav-toggle>Menu</a><a class="btn" href="game.html">Get Started</a></div>
   </div>
-  <div class="right"><a class="btn ghost" data-nav-toggle>Menu</a><a class="btn" href="game.html">Play</a></div>
-</div></nav>
-<header class="hero"><div class="container"><h1>Blog</h1><p>Readable, practical posts about building smooth browser games—and why people love to play them.</p></div></header>
-<section class="section container"><div class="blog-grid">
+</nav>
+<header class="hero"><div class="container"><h1>The USA Sports Hub Blog</h1><p>Your ultimate source for NFL and MLB analysis, game previews, and insights into the world of American sports.</p></div></header>
 
-<div class="card blog-card">
-  <h3>How to Make Mobile Canvas Games Feel Fast</h3>
-  <div class="meta">An actionable checklist for silky 60 FPS on mid-range phones.</div>
-  <p class="excerpt">At 60 FPS you have ~16.67ms per frame; reserve ~4–5ms for the browser. Keep your game loop consistently under ~12ms and move non-critical work (analytics, logging) outside the loop. Batch fills/strokes, reuse gradients, …</p>
-  <a class="btn ghost read" href="posts/mobile-canvas-fast.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Designing Rewarding Power-ups</h3>
-  <div class="meta">Why shields, slow-mo and multipliers keep players returning.</div>
-  <p class="excerpt">A temporary shield lets players experiment without losing progress, raising engagement and skill. Brief slow-motion during spikes helps players regain control and feel powerful. Score multipliers tied to consecutive succ…</p>
-  <a class="btn ghost read" href="posts/rewarding-powerups.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Latency & Controls That Feel Right</h3>
-  <div class="meta">Tuning input so movement feels immediate and predictable.</div>
-  <p class="excerpt">Update position as soon as input arrives; apply smoothing only for visuals. Start with linear movement; introduce acceleration curves later if they improve control. Move relative to finger delta, not absolute position, t…</p>
-  <a class="btn ghost read" href="posts/latency-controls.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Local Leaderboards That Actually Work</h3>
-  <div class="meta">Zero-backend high scores with useful constraints.</div>
-  <p class="excerpt">Keep score and ISO timestamp; sort descending and trim the array to top 50 entries. Save on game over or explicit action; avoid spamming storage every frame. Let privacy-minded users clear scores. Respect their choice.</p>
-  <a class="btn ghost read" href="posts/local-leaderboards.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>A Quick Accessibility Checklist for Games</h3>
-  <div class="meta">Small changes that make a big difference.</div>
-  <p class="excerpt">Ensure legible contrast and at least 16px body text; don’t rely on color alone. Every action should be possible with a keyboard on desktop. Pause animations when the tab is hidden; consider respecting prefers-reduced-mot…</p>
-  <a class="btn ghost read" href="posts/a11y-checklist.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Responsive Canvas Without Breaking Physics</h3>
-  <div class="meta">Keep logic resolution fixed; scale visuals with CSS.</div>
-  <p class="excerpt">Run physics at a constant resolution (e.g., 900×520). Scale display with CSS for devices. Always clamp entity positions to the internal width/height to avoid out-of-bounds issues. If desired, render to a 2× buffer for cr…</p>
-  <a class="btn ghost read" href="posts/responsive-canvas.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Ship Fast with Plain JavaScript</h3>
-  <div class="meta">Fewer dependencies, fewer failures.</div>
-  <p class="excerpt">For a small game site, frameworks add weight. Vanilla JS keeps performance predictable. Organize by features: game loop, input, rendering. Keep modules small and testable. Use DevTools coverage and Lighthouse for quick a…</p>
-  <a class="btn ghost read" href="posts/ship-plain-js.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Ethical Monetization for Game Sites</h3>
-  <div class="meta">Respect players and you’ll keep them.</div>
-  <p class="excerpt">Keep monetization away from controls; never block gameplay unexpectedly. Cap interruptions and empower players with clear choices. Explain what data is collected and why. Provide a privacy contact path.</p>
-  <a class="btn ghost read" href="posts/ethical-monetization.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Top 10 Free Browser Games to Play This Weekend</h3>
-  <div class="meta">A curated, evergreen list you can update.</div>
-  <p class="excerpt">Look for games that load under 3 seconds, play well with a single hand, and have restart loops under 2 seconds. Pixel-art titles age well and run on low-end hardware. Check itch.io’s HTML5 tag and browser-game subreddits…</p>
-  <a class="btn ghost read" href="posts/top-browser-games.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Why Retro Games Still Matter in 2025</h3>
-  <div class="meta">Old rules that make modern games better.</div>
-  <p class="excerpt">Small memory budgets forced tight level design and readable mechanics. Limited palettes and strong silhouettes help players parse action instantly. Short sessions fit modern life—perfect for browsers and mobile.</p>
-  <a class="btn ghost read" href="posts/why-retro-matters.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>Indie Watchlist: Upcoming HTML5 Titles</h3>
-  <div class="meta">Small teams, big ideas worth tracking.</div>
-  <p class="excerpt">Novel input ideas, strong themes, and accessible loops. Leave feedback, star repos, and wishlist projects when available.</p>
-  <a class="btn ghost read" href="posts/indie-watchlist.html">Read article</a>
-</div>
-<div class="card blog-card">
-  <h3>UI/UX Principles for Casual Web Games</h3>
-  <div class="meta">Design moves that turn new visitors into repeat players.</div>
-  <p class="excerpt">Buttons look like buttons; controls are labeled on first run. Restart in one tap; show best score to motivate another try. Add complexity after the first success, not before.</p>
-  <a class="btn ghost read" href="posts/ui-ux-for-casual.html">Read article</a>
-</div>
-</div></section>
-<footer class="footer"><div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
-  <div>© 2025 GameForge+. All rights reserved.</div><div><span class="badge">Responsive • Age-gate</span></div>
-</div></footer>
-<script src="assets/js/main.js"></script>
-</body></html>\n<footer style="background:#0b1220;color:#e5e7eb;border-top:1px solid #1f2937">
-  <div style="max-width:960px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
-    <div style="opacity:.9">© 2025 GameForge</div>
-    <nav style="display:flex;gap:16px;flex-wrap:wrap">
-      <a href="privacy.html" style="color:#38bdf8;text-decoration:none">Privacy</a>
-      <a href="cookie-policy.html" style="color:#38bdf8;text-decoration:none">Cookie Policy</a>
-      <a href="disclaimer.html" style="color:#38bdf8;text-decoration:none">Disclaimer</a>
-      <a href="community-guidelines.html" style="color:#38bdf8;text-decoration:none">Community Guidelines</a>
-      <a href="dmca.html" style="color:#38bdf8;text-decoration:none">DMCA</a>
-      <a href="faq.html" style="color:#38bdf8;text-decoration:none">FAQ</a>
-      <a href="sitemap.html" style="color:#38bdf8;text-decoration:none">Sitemap</a>
-      <a href="contact.html" style="color:#38bdf8;text-decoration:none">Contact</a>
-    </nav>
+<section class="section container">
+  <div class="card">
+    <h2>From the Editors: Why We Cover Sports</h2>
+    <p>Welcome to our corner of the internet, a space dedicated entirely to the thrill of the game. We started this blog for one simple reason: we believe that sports are more than just a pastime; they're a powerful way to connect, debate, and celebrate with people you care about. In a world that can often feel disconnected, a shared love for a team can bridge any distance.</p>
+    <p>Our goal is to be the analyst who always has the sharpest take. We're here to help you navigate the season, understand the stats, and find those key insights that will make you the smartest fan in the room. Every article you read here is born from genuine passion and countless hours of watching games. We don't just look at the box scores; we look for the story—the moments of triumph, the strategic shifts, and the rivalries that make sports truly special.</p>
+    <p>We're committed to providing honest, practical, and fan-centric advice. We'll tell you which teams are contenders, which players are on the rise, and how to get the most out of your viewing experience. Thank you for trusting us to be your guide. Now, let's talk sports.</p>
   </div>
-</footer>
+</section>
+
+<section class="section container">
+  <h2>Featured Guide</h2>
+  <div class="card blog-card" style="min-height: auto;">
+    <h3>Top 5 NFL Quarterbacks to Watch This Season</h3>
+    <div class="meta">Our most popular guide for the upcoming NFL season.</div>
+    <p class="excerpt">The quarterback position is the most important in sports. We break down the top signal-callers who are poised to have a breakout year. From established veterans chasing a ring to young guns looking to make their mark, these are the players who will define the season. We analyze their stats, their supporting casts, and their schedules to give you the inside scoop.</p>
+    <a class="btn ghost read" href="posts/mobile-first-design.html">Read the full guide</a>
+  </div>
+</section>
+
+<section class="section container">
+  <h2>Season Previews & Top Lists</h2>
+  <p>Don't know who to root for? Start here. We've curated lists of the best teams and players to watch.</p>
+  <div class="blog-grid">
+    <div class="card blog-card"><h3>MLB Power Rankings: Who's on Top?</h3><div class="meta">Weekly updates on the best teams in baseball.</div><p class="excerpt">We rank every team in the league based on performance, injuries, and upcoming schedules. See where your favorite team lands this week.</p><a class="btn ghost read" href="posts/why-runner-works.html">Read article</a></div>
+    <div class="card blog-card"><h3>NFL Defense Rankings</h3><div class="meta">Defense wins championships.</div><p class="excerpt">We break down the top defensive units in the NFL. Who has the best pass rush? Who has the strongest secondary? Find out here.</p><a class="btn ghost read" href="posts/sound-and-feedback.html">Read article</a></div>
+    <div class="card blog-card"><h3>Fantasy Football Sleepers</h3><div class="meta">Win your league with these hidden gems.</div><p class="excerpt">Don't just draft the big names. We identify the undervalued players who could have a massive impact on your fantasy team this year.</p><a class="btn ghost read" href="posts/retro-vibes.html">Read article</a></div>
+    <div class="card blog-card"><h3>The History of the World Series</h3><div class="meta">A look back at the greatest moments.</div><p class="excerpt">From walk-off home runs to perfect games, we revisit the most iconic moments in World Series history.</p><a class="btn ghost read" href="posts/difficulty-curves.html">Read article</a></div>
+    <div class="card blog-card"><h3>Understanding NFL Salary Caps</h3><div class="meta">The business side of football.</div><p class="excerpt">How do teams manage their rosters? We explain the salary cap and how it affects player movement and team building.</p><a class="btn ghost read" href="posts/retro-vibes.html">Read article</a></div>
+    <div class="card blog-card"><h3>Rookie Watch: MLB's Next Stars</h3><div class="meta">The future of the game is here.</div><p class="excerpt">We highlight the most exciting young players who are making their debut this season. Keep an eye on these future All-Stars.</p><a class="btn ghost read" href="posts/why-runner-works.html">Read article</a></div>
+  </div>
+</section>
+
+<section class="section container">
+  <h2>Fan Culture & How-To's</h2>
+  <p>Being a fan is about more than just watching. These articles explore the culture of sports, from tailgating tips to understanding advanced stats.</p>
+  <div class="blog-grid">
+    <div class="card blog-card"><h3>The Art of Tailgating</h3><div class="meta">How to host the perfect pre-game party.</div><p class="excerpt">Food, drinks, and games. We give you the ultimate guide to throwing a tailgate party that will be the envy of the parking lot.</p><a class="btn ghost read" href="posts/session-length.html">Read article</a></div>
+    <div class="card blog-card"><h3>A Parent's Guide to Youth Sports</h3><div class="meta">Navigating the world of little league and pee wee football.</div><p class="excerpt">Sports are a great way for kids to learn teamwork. We provide tips on how to support your young athlete and ensure they have a positive experience.</p><a class="btn ghost read" href="posts/mobile-first-design.html">Read article</a></div>
+    <div class="card blog-card"><h3>Advanced Stats 101</h3><div class="meta">Go beyond batting average.</div><p class="excerpt">What is WAR? What is DVOA? We explain the advanced metrics that analysts use to evaluate players and teams.</p><a class="btn ghost read" href="posts/sound-and-feedback.html">Read article</a></div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+<div>© 2025 USA Sports Hub. All rights reserved.</div><div style="display:flex;gap:12px;align-items:center"><span class="badge">Responsive • Sports Data</span></div>
+</div></footer><script src="assets/js/main.js"></script></body></html>

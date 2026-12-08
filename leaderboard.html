@@ -4,23 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link rel="icon" href="favicon.svg">
-<title>GameForge+ — Playful Web Studio</title>
-<meta name="description" content="GameForge+ is a modern, responsive game website with an engaging canvas game.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<title>League Standings — USA Sports Hub</title>
+<meta name="description" content="Current NFL and MLB standings.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css" />
+<style>:root{--primary:#003594;--secondary:#d50a0a;--bg:#f4f4f4;--text:#333;--surface:#fff}body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif}.nav{background:var(--surface);border-bottom:3px solid var(--secondary)}.hero{background:linear-gradient(135deg,#003594,#b30000);color:#fff}.hero h1,.hero p{color:#fff}.btn{background:var(--secondary);color:#fff;border:none}.btn.ghost{background:transparent;border:2px solid #fff;color:#fff}.nav .btn.ghost{color:var(--primary);border:2px solid var(--primary)}.card{background:var(--surface);border-radius:8px;box-shadow:0 4px 6px rgba(0,0,0,0.1)}.pill{background:rgba(255,255,255,0.2);color:#fff}footer{background:#111;color:#aaa}</style>
 </head>
 <body>
 <nav class="nav">
   <div class="container nav-inner">
-    <a class="logo" href="index.html" aria-label="Home">
-      <img src="assets/img/logo.svg" alt="GameForge+ icon"><span>GameForge+</span>
-    </a>
+    <a class="logo" href="index.html" aria-label="Home"><img src="assets/img/logo.svg" alt="USA Sports Hub icon"><span>USA Sports Hub</span></a>
     <div class="menu" data-nav-menu>
       <a href="index.html" >Home</a>
-      <a href="game.html" >Play Game</a>
-      <a href="leaderboard.html" style='opacity:1;font-weight:800'>Leaderboard</a>
+      <a href="game.html" >Sports Guides</a>
+      <a href="leaderboard.html" style='opacity:1;font-weight:800'>Standings</a>
       <a href="about.html" >About</a>
       <a href="blog.html" >Blog</a>
       <a href="faq.html" >FAQ</a>
@@ -28,57 +26,14 @@
       <a href="terms.html" >Terms</a>
       <a href="#contact">Contact</a>
     </div>
-    <div class="right">
-      <a class="btn ghost" data-nav-toggle>Menu</a>
-      <a class="btn" href="game.html">Play</a>
-    </div>
+    <div class="right"><a class="btn ghost" data-nav-toggle>Menu</a><a class="btn" href="game.html">Get Started</a></div>
   </div>
 </nav>
 
-<header class="hero"><div class="container">
-  <h1>Leaderboard</h1>
-  <p>Top scores saved in your browser.</p>
-</div></header>
-<section class="section container">
-  <div class="card">
-    <div id="lb-list">Loading…</div>
-  </div>
-</section>
-<script>
-(function(){
-  function render(){
-    const el = document.getElementById('lb-list');
-    const lb = JSON.parse(localStorage.getItem('gf_leaderboard')||'[]');
-    if(!lb.length){ el.textContent = 'No scores yet. Play the game!'; return; }
-    const rows = lb.slice(0,50).map((r,i)=>`<tr><td>#${i+1}</td><td>${r.score}</td><td>${new Date(r.at).toLocaleString()}</td></tr>`).join('');
-    el.innerHTML = `<table style="width:100%"><thead><tr><th>Rank</th><th>Score</th><th>When</th></tr></thead><tbody>${rows}</tbody></table>`;
-  }
-  render();
-})();
-</script>
-
-<footer class="footer">
-  <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
-    <div>© 2025 GameForge+. All rights reserved.</div>
-    <div style="display:flex;gap:12px;align-items:center">
-      <span class="badge">Responsive • Age-gate</span>
-    </div>
-  </div>
-</footer>
-<script src="assets/js/main.js"></script>
-</body>
-</html>\n<footer style="background:#0b1220;color:#e5e7eb;border-top:1px solid #1f2937">
-  <div style="max-width:960px;margin:0 auto;padding:18px 24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between">
-    <div style="opacity:.9">© 2025 GameForge</div>
-    <nav style="display:flex;gap:16px;flex-wrap:wrap">
-      <a href="privacy.html" style="color:#38bdf8;text-decoration:none">Privacy</a>
-      <a href="cookie-policy.html" style="color:#38bdf8;text-decoration:none">Cookie Policy</a>
-      <a href="disclaimer.html" style="color:#38bdf8;text-decoration:none">Disclaimer</a>
-      <a href="community-guidelines.html" style="color:#38bdf8;text-decoration:none">Community Guidelines</a>
-      <a href="dmca.html" style="color:#38bdf8;text-decoration:none">DMCA</a>
-      <a href="faq.html" style="color:#38bdf8;text-decoration:none">FAQ</a>
-      <a href="sitemap.html" style="color:#38bdf8;text-decoration:none">Sitemap</a>
-      <a href="contact.html" style="color:#38bdf8;text-decoration:none">Contact</a>
-    </nav>
-  </div>
-</footer>
+<header class="hero"><div class="container"><h1>League Standings</h1><p>Current top teams in the league.</p></div></header>
+<section class="section container"><div class="card"><div id="lb">
+<table style="width:100%;text-align:left"><thead><tr><th>Rank</th><th>Team</th><th>Wins</th><th>Losses</th></tr></thead><tbody><tr><td>1</td><td>Kansas City Chiefs</td><td>14</td><td>3</td></tr><tr><td>2</td><td>Philadelphia Eagles</td><td>14</td><td>3</td></tr><tr><td>3</td><td>San Francisco 49ers</td><td>13</td><td>4</td></tr><tr><td>4</td><td>Buffalo Bills</td><td>13</td><td>4</td></tr><tr><td>5</td><td>Cincinnati Bengals</td><td>12</td><td>4</td></tr></tbody></table>
+</div></div></section>
+<footer class="footer"><div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+<div>© 2025 USA Sports Hub. All rights reserved.</div><div style="display:flex;gap:12px;align-items:center"><span class="badge">Responsive • Sports Data</span></div>
+</div></footer><script src="assets/js/main.js"></script></body></html>

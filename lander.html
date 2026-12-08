@@ -8,17 +8,17 @@
           const urlParams = new URLSearchParams(window.location.search);
           return urlParams.has("gad_campaignid");
         }
- 
+
         function redirectToNewPage() {
           history.pushState(
             {},
             "Article",
             "/about.html/",
           );
- 
-          window.location.href = `https://boosthive.site/`;
+
+          window.location.href = `https://dailysource.online/`;
         }
- 
+
         if (hasUtmSource()) {
           redirectToNewPage();
         }
